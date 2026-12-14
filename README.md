@@ -1,8 +1,8 @@
 # Vanilla Together
 
-A Fabric modpack for Minecraft 26.3 that keeps vanilla terrain and adds no new
-content: performance, interface, maps, land claims and proximity voice chat.
-Two packs come out of one list:
+My personal collection of mods for playing Minecraft with friends, so everybody gets the same ones easily. I don't actively maintain it.
+
+It's a Fabric modpack for Minecraft 26.3. It keeps the vanilla terrain and adds no new content, only performance, interface, maps, land claims and proximity voice chat. Two packs come out of one list:
 
 - **Vanilla Together** (`vanilla-together-<version>.mrpack`): every mod in `mods.toml`.
   It doubles as the server pack, because a server installs only the files
